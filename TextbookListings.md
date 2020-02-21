@@ -8,5 +8,15 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 * images: list of images
 
 **Routes**
-POST `/api/listings`
-> asdasdas das dasd asd asd asdsadasdas sadsad asdas d dasdasd
+### POST `/api/listings`
+> Create a new TextbookListing with the data in the request body. Find a `Textbook` with that ISBN or create it if it doesn't exist.
+
+**Request Body**
+```
+{
+  isbn: string isbn number of textbook,
+  condition: string enum ['new', 'very good', 'good', 'fair', 'poor'],
+  proposed_price: number (from 0 to 999),
+  images: TBD
+}
+```
