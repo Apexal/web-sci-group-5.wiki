@@ -1,0 +1,12 @@
+A Textbook represents a, well, textbook. It is separate from a listing of a textbook that a user makes, which means that if multiple people put the same textbook up for sale, there is one `Textbook` document but two `TextbookListing`s. This lets us track the multiple prices that a textbook was sold for.
+
+We can use a ISBN search API to get the info about the book. We can use a barcode reader to get the ISBN.
+
+Schema
+- title: string
+- isbn: string
+- author(s): string
+- publisher: string
+- edition: number
+- cover image: image
+- retail price: number
