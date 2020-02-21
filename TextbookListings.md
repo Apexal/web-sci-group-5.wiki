@@ -6,3 +6,7 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 * proposed price: number
 * condition: string
 * images: list of images
+
+**Routes**
+POST `/api/listings`
+> asdasdas das dasd asd asd asdsadasdas sadsad asdas d dasdasd
