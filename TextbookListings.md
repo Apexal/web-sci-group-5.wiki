@@ -7,7 +7,11 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 * condition: string
 * images: list of images
 
-**Routes**
+## Routes
+
+### GET `/api/listings/:textbookListingId`
+> Get a TextbookList from its ID
+
 ### POST `/api/listings`
 > Create a new TextbookListing with the data in the request body. Find a `Textbook` with that ISBN or create it if it doesn't exist.
 
