@@ -10,3 +10,8 @@ Schema
 - edition: number
 - cover image: image
 - retail price: number
+
+## Routes
+
+## GET `/api/textbooks/:textbookId`
+> Find a Textbook by its ID (ISBN)
