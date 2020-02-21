@@ -42,3 +42,8 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 **Request Body**
 ```subschema of textbook listing without id```
+
+---
+
+### DELETE `/api/listings/:listingId`
+> Delete the TextbookListing (not the Textbook) with ID `listingId`
