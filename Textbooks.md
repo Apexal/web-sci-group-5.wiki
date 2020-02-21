@@ -2,7 +2,7 @@ A Textbook represents a, well, textbook. It is separate from a listing of a text
 
 We can use a ISBN search API to get the info about the book. We can use a barcode reader to get the ISBN.
 
-Schema
+**Schema**
 - title: string
 - isbn: string
 - author(s): string
@@ -15,3 +15,10 @@ Schema
 
 ## GET `/api/textbooks/:textbookId`
 > Find a Textbook by its ID (ISBN)
+
+**Response**
+```json
+{
+    textbook object
+}
+```
