@@ -8,3 +8,15 @@ Schema
 - graduation year: number
 - major(s): string
 - crns: array of strings
+
+## Routes
+
+### GET `/api/users/:userId`
+> Get a User with id `userId` or throws 404 if not found
+
+**Response**
+```
+{
+    user object
+}
+```
