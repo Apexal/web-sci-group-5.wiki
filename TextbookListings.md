@@ -9,8 +9,10 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 ## Routes
 
-### GET `/api/listings/:textbookListingId`
+### GET `/api/listings/:listingId`
 > Get a TextbookList from its ID
+
+---
 
 ### POST `/api/listings`
 > Create a new TextbookListing with the data in the request body. Find a `Textbook` with that ISBN or create it if it doesn't exist.
@@ -24,3 +26,19 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
   images: TBD
 }
 ```
+
+---
+
+### PUT `/api/listings/:listingId`
+> Replace the TextbookListing with the request body
+
+**Request Body**
+```schema of textbook listing without id```
+
+---
+
+### PATCH `/api/listings/:lisitingId`
+> Update the specified TextbookListing with id `listingId` with the data in the request body
+
+**Request Body**
+```subschema of textbook listing without id```
