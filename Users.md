@@ -17,6 +17,8 @@ Schema
 **Response**
 User document
 
+---
+
 ### GET `/api/users/:userId`
 > Get a User with id `userId` or throws 404 if not found
 
