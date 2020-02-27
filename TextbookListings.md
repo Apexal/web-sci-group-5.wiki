@@ -9,12 +9,12 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 ## Routes
 
-### GET `/api/listings/:listingId`
+### GET `/api/listings/:listingId` [❌ not yet implemented]
 > Get a TextbookList from its ID
 
 ---
 
-### POST `/api/listings`
+### POST `/api/listings` [❌ not yet implemented]
 > Create a new TextbookListing with the data in the request body. Find a `Textbook` with that ISBN or create it if it doesn't exist.
 
 **Request Body**
@@ -29,7 +29,7 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 ---
 
-### PUT `/api/listings/:listingId`
+### PUT `/api/listings/:listingId` [❌ not yet implemented]
 > Replace the TextbookListing with the request body
 
 **Request Body**
@@ -37,7 +37,7 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 ---
 
-### PATCH `/api/listings/:lisitingId`
+### PATCH `/api/listings/:lisitingId` [❌ not yet implemented]
 > Update the specified TextbookListing with id `listingId` with the data in the request body
 
 **Request Body**
@@ -45,5 +45,5 @@ A TextbookListing is made when a seller puts a textbook up for sale. If its the 
 
 ---
 
-### DELETE `/api/listings/:listingId`
+### DELETE `/api/listings/:listingId` [❌ not yet implemented]
 > Delete the TextbookListing (not the Textbook) with ID `listingId`
