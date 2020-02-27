@@ -19,7 +19,7 @@ User document
 
 ---
 
-### GET `/api/users/:userId`
+### GET `/api/users/:userId` [❌ not yet implemented]
 > Get a User with id `userId` or throws 404 if not found
 
 **Response**
