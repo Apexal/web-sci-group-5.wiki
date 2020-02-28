@@ -14,7 +14,7 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 ## Routes
 
 ## GET `/api/textbooks/:textbookId`
-> Find a Textbook by its ID (ISBN)
+> Find a Textbook by its ID
 
 **Response**
 ```json
