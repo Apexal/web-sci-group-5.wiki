@@ -7,8 +7,8 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 - isbn: string
 - author(s): string
 - publisher: string
-- edition: number
-- cover image: image
+- edition: string
+- cover image: URL string
 - retail price: number
 
 ## Routes
@@ -21,4 +21,17 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 {
     textbook object
 }
+```
+
+
+## POST `/api/textbooks/`
+> Return required textbooks along with course information based on CRNs
+
+**Response**
+```json
+{[
+    courseName,
+    instructor,
+    textbook object[]
+]}
 ```
