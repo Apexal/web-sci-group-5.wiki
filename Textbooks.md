@@ -13,6 +13,17 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 
 ## Routes
 
+## GET `/api/textbooks`
+> Get all textbooks
+
+```
+[
+	textbook objects
+]
+```
+
+---
+
 ## GET `/api/textbooks/:textbookId`
 > Find a Textbook by its ID
 
@@ -24,7 +35,7 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 ```
 
 
-## POST `/api/textbooks/`
+## POST `/api/textbooks/import`
 > Return required textbooks along with course information based on CRNs
 
 **Response**
