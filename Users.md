@@ -11,11 +11,31 @@ Schema
 
 ## Routes
 
+### GET `/api/users`
+> Get limited info on all users
+
+**Response**
+```
+[
+	user documents
+]
+```
+
+---
+
 ### GET `/api/users/me`
 > Get the current logged in user
 
 **Response**
 User document
+
+---
+
+### PATCH `/api/users/me`
+> Update the current logged in user
+
+**Response**
+updated User document
 
 ---
 
