@@ -28,7 +28,7 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 > Find a Textbook by its ID
 
 **Response**
-```json
+```
 {
     textbook object
 }
@@ -39,7 +39,7 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 > Return required textbooks along with course information based on CRNs
 
 **Response**
-```json
+```
 {[
     courseName,
     instructor,
