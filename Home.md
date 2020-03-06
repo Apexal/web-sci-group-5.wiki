@@ -1,2 +1,1 @@
-# Idea
-TBD
+This wiki holds development info on the models and routes for the server. Use the sidebar on the right to navigate.
