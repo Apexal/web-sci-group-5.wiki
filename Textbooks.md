@@ -34,6 +34,28 @@ We can use a ISBN search API to get the info about the book. We can use a barcod
 }
 ```
 
+## PATCH `/api/textbooks/:textbookId`
+> Update a Textbook by its ID
+
+**Request Body**
+- properties of the Textbook document to update
+
+**Response**
+```
+{
+    updated textbook object
+}
+```
+
+## DELETE `/api/textbooks/:textbookId`
+> Delete a Textbook by its ID
+
+**Response**
+```
+{
+    deleted textbook object
+}
+```
 
 ## POST `/api/textbooks/import`
 > Return required textbooks along with course information based on CRNs
